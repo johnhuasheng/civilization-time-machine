@@ -1,0 +1,403 @@
+@media (min-width: 1750px) {
+  .focus-panel {
+    width: 335px;
+  }
+  .globe-zone {
+    left: 26%;
+    right: 4%;
+  }
+  .summary {
+    font-size: 16px;
+  }
+  .map-key,
+  .controls-hint,
+  footer {
+    font-size: 12px;
+  }
+  .film-card {
+    height: 120px;
+  }
+  .timeline {
+    min-height: 154px;
+  }
+  .map-top button,
+  nav button {
+    font-size: 15px;
+  }
+}
+@media (max-height: 780px) and (min-width: 761px) {
+  header {
+    height: 62px;
+  }
+  .timeline {
+    min-height: 110px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .tour-feature {
+    margin-top: 18px;
+  }
+  .film-card {
+    height: 78px;
+  }
+  .focus-sub {
+    margin-top: 12px;
+  }
+  .meta-pills {
+    margin-top: 11px;
+  }
+  .summary {
+    margin: 11px 0 14px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  .focus-panel {
+    top: 51%;
+  }
+  .map-breadcrumb {
+    top: 19px;
+  }
+  .map-top {
+    top: 13px;
+  }
+  .eyebrow {
+    font-size: 9px;
+  }
+  .year-number {
+    font-size: 37px;
+  }
+  .map-key,
+  .controls-hint,
+  .coordinates {
+    bottom: 13px;
+  }
+}
+@media (max-width: 1000px) {
+  header {
+    gap: 15px;
+  }
+  nav {
+    gap: 16px;
+  }
+  nav button {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .brand strong {
+    font-size: 21px;
+  }
+  .brand img {
+    width: 34px;
+  }
+  .brand small {
+    font-size: 7px;
+  }
+  .header-actions {
+    gap: 8px;
+  }
+  .focus-panel {
+    width: 218px;
+  }
+  .globe-zone {
+    left: 28%;
+    right: 2%;
+  }
+  .map-rail {
+    right: 18px;
+  }
+  .coordinates {
+    right: 10px;
+  }
+  .summary {
+    font-size: 12px;
+  }
+  .film-card {
+    height: 83px;
+  }
+  .header-actions i {
+    display: none;
+  }
+  .time-controls {
+    gap: 1px;
+  }
+  .english nav button {
+    font-size: 11px;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --pad: 17px;
+  }
+  .app {
+    min-height: 550px;
+  }
+  .brand img {
+    width: 30px;
+  }
+  .brand {
+    gap: 7px;
+  }
+  .brand strong {
+    font-size: 19px;
+  }
+  .brand small {
+    font-size: 6px;
+  }
+  header {
+    height: 55px;
+    gap: 12px;
+    justify-content: space-between;
+  }
+  nav {
+    order: 3;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 46px;
+    background: #14181c;
+    border-top: 1px solid var(--line);
+    justify-content: space-around;
+    gap: 0;
+    z-index: 9;
+  }
+  nav button {
+    font-size: 10px;
+    gap: 5px;
+  }
+  nav button.active:after {
+    bottom: auto;
+    top: 0;
+  }
+  .timeline {
+    min-height: 109px;
+    gap: 13px;
+    padding: 11px var(--pad);
+  }
+  .year-block {
+    width: 78px;
+    align-self: stretch;
+  }
+  .year-block .kicker {
+    font-size: 10px;
+  }
+  .year-block .kicker svg,
+  .kicker .micro,
+  .time-heading .micro,
+  .year-number svg {
+    display: none;
+  }
+  .year-number {
+    font-size: 28px;
+    gap: 2px;
+  }
+  .year-number span {
+    font-size: 11px;
+  }
+  .era-tag {
+    font-size: 9px;
+  }
+  .time-heading {
+    margin-bottom: 18px;
+  }
+  .time-heading h3 {
+    font-size: 11px;
+  }
+  .time-controls button {
+    width: 17px;
+  }
+  .time-controls .play-year {
+    width: 21px;
+  }
+  .time-controls .divider {
+    margin: 0;
+  }
+  .speed {
+    margin: 0;
+  }
+  .speed select {
+    font-size: 10px;
+  }
+  .tick-labels button {
+    font-size: 8px;
+  }
+  .tick-labels button:nth-child(even) {
+    visibility: hidden;
+  }
+  .ruler {
+    height: 32px;
+  }
+  .year-flag {
+    font-size: 9px;
+  }
+  .timeline + .year-edit {
+    z-index: 6;
+  }
+  footer {
+    margin-bottom: 46px;
+    height: 25px;
+    font-size: 8px;
+  }
+  footer button b {
+    font-size: 8px;
+  }
+  footer button,
+  footer > span {
+    gap: 5px;
+  }
+  .globe-zone {
+    left: 0;
+    right: 0;
+    top: 30px;
+    bottom: 18px;
+  }
+  .map-breadcrumb {
+    top: 15px;
+    font-size: 10px;
+    gap: 8px;
+  }
+  .map-top {
+    top: 43px;
+    right: 12px;
+    gap: 4px;
+  }
+  .map-top button {
+    height: 29px;
+    font-size: 10px;
+    padding: 0 7px;
+    gap: 4px;
+  }
+  .map-rail {
+    right: 10px;
+    top: 60%;
+    gap: 5px;
+  }
+  .map-rail button {
+    width: 29px;
+    height: 29px;
+  }
+  .map-rail .north {
+    display: none;
+  }
+  .focus-panel {
+    display: none;
+  }
+  .focus-panel.mobile-visible {
+    display: block;
+    top: auto;
+    left: 12px;
+    right: 12px;
+    bottom: 37px;
+    transform: none;
+    width: auto;
+    background: #14191df5;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 17px;
+    max-height: calc(100% - 88px);
+    overflow: auto;
+    z-index: 4;
+  }
+  .mobile-close {
+    display: block;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+  }
+  .mobile-open {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    position: absolute;
+    z-index: 2;
+    left: var(--pad);
+    top: 43px;
+    color: #d3bd94;
+    font-size: 10px;
+    padding: 6px;
+  }
+  .focus-panel h1 {
+    font-size: 33px;
+  }
+  .focus-panel .summary {
+    max-width: 100%;
+    margin: 8px 0;
+  }
+  .focus-sub,
+  .meta-pills {
+    margin-top: 8px;
+  }
+  .tour-feature {
+    margin-top: 12px;
+    width: 100%;
+  }
+  .film-card {
+    height: 63px;
+  }
+  .focus-panel .latin {
+    font-size: 16px;
+  }
+  .map-key {
+    left: var(--pad);
+    bottom: 12px;
+    font-size: 9px;
+    gap: 10px;
+  }
+  .controls-hint {
+    display: none;
+  }
+  .coordinates {
+    bottom: -7px;
+    font-size: 8px;
+    right: 15px;
+  }
+  .tool-pop {
+    top: 80px;
+    right: 12px;
+    max-height: calc(100% - 90px);
+  }
+  .immersive nav {
+    display: none;
+  }
+  .immersive .map-top {
+    top: 10px;
+  }
+  .immersive .mobile-open {
+    display: none;
+  }
+  .immersive .timeline {
+    margin-bottom: 0;
+  }
+  .drawer-content {
+    padding: 18px 20px 30px;
+  }
+  .pin {
+    font-size: 9px;
+  }
+  .station-media img {
+    height: 63px;
+  }
+  .header-actions {
+    margin-left: auto;
+  }
+}
+@media (max-width: 380px) {
+  .year-block {
+    width: 60px;
+  }
+  .time-heading h3 {
+    display: none;
+  }
+  .time-heading {
+    justify-content: flex-end;
+  }
+  footer button b {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

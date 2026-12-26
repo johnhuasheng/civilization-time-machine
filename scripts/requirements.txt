@@ -1,0 +1,5 @@
+requests>=2.31,<3
+shapely>=2.0,<3
+ijson>=3.2,<4
+Pillow>=10,<13
+beautifulsoup4>=4.12,<5
