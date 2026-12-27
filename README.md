@@ -1,3 +1,21 @@
+# 文明长河
+
+转动双语历史地球，从公元 117 年出发，沿时间轴查看文明分布、历史事件与遗址照片，对比同一时期的不同地区。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/civilization-time-machine/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/civilization-time-machine/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [历史资料](https://github.com/johnhuasheng/civilization-time-machine/tree/main/public/data)
+- [项目说明](https://github.com/johnhuasheng/civilization-time-machine/tree/main/docs)
+- [地球源码](https://github.com/johnhuasheng/civilization-time-machine/tree/main/src)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 文明长河 · Civilization Time Machine
 
 ![生产版地球探索首屏](docs/preview.jpg)
